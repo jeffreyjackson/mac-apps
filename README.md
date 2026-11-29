@@ -141,6 +141,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [CocoaRestClient](https://github.com/mmattozzi/cocoa-rest-client) - Native app for testing HTTP/REST endpoints.
 - [Color Picker Pro](https://github.com/oscardelben/Color-Picker-Pro) - Color detection tool for designers and developers.
 - [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Mirror, control and test Android emulators and phones, iOS simulators and iPhones side by side.
+- [Devtop](https://github.com/islandboymv/devtop) - Activity monitor for developers that shows which project, dev server or container is behind each port.
 - [GitUp](https://github.com/git-up/GitUp) - Simple but powerful Git client for macOS.
 - [Hex Fiend](https://github.com/HexFiend/HexFiend) - Fast hex editor for macOS.
 - [iro](https://github.com/ripeworks/iro) - Color picker menu bar app.
