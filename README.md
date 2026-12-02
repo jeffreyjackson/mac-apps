@@ -93,6 +93,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [ImageAlpha](https://github.com/kornelski/ImageAlpha) - Mac GUI for pngquant, pngnq and posterizer. (archived)
 - [ItsPaint](https://github.com/joshlin2201/itspaint) - MS Paint for the Mac, written in Swift.
 - [Kap](https://github.com/wulkano/kap) - Screen recorder built with web technology.
+- [LocalSR](https://github.com/HerRei/local-upscale) - Upscales photos and videos and removes noise, blur and JPEG artifacts with on-device models, using the Neural Engine.
 - [LumaView](https://github.com/ixiehao/LumaView) - Folder-based image viewer with EXIF information and multipage PDF support.
 - [mac2imgur](https://github.com/mileswd/mac2imgur) - Upload screenshots and images to Imgur.
 - [MP4Flow](https://github.com/ixiehao/MP4Flow) - FFmpeg front end for batch MP4 conversion, trimming, cropping, rotation and merging; needs FFmpeg installed.
