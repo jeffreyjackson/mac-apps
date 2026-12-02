@@ -193,6 +193,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [dshb](https://github.com/beltex/dshb) - Terminal system monitor written in Swift.
 - [Dusty](https://github.com/yagcioglutoprak/dusty) - Menu bar disk cleaner with an allowlist-only deletion engine.
 - [Eul](https://github.com/gao-sun/eul) - System monitoring app for macOS.
+- [Fanny](https://github.com/DanielStormApps/Fanny) - Shows fan speeds and CPU and GPU temperatures in the menu bar and in widgets.
 - [Featherbar](https://github.com/nim444/featherbar) - Featherweight menu bar system monitor showing CPU, RAM, power and temperature.
 - [FileZilla](https://filezilla-project.org/) - Cross-platform FTP and SFTP client written in C++ and wxWidgets.
 - [GrandPerspective](https://sourceforge.net/projects/grandperspectiv/) - Disk usage visualisation for macOS.
