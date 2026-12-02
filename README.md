@@ -262,6 +262,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 
 - [AnyBar](https://github.com/tonsky/AnyBar) - Menu bar status indicator you can control from scripts.
 - [app-menu](https://github.com/barseghyanartur/app-menu) - The missing Applications menu for macOS.
+- [CapyBar](https://github.com/stepn1k/CapyBar) - Hide chosen menu bar icons on macOS 27, including ones behind the notch, and open them from a panel.
 - [Holeberry](https://github.com/pedrovieira/Holeberry) - Monitor and control your Pi-hole instances from the menu bar.
 - [Menew](https://github.com/Quost/menew) - Clipboard history, command palette, window layouts, screenshots, system monitor and meeting minutes in one menu bar app, with on-device AI.
 - [MRRDock](https://github.com/simonsruggi/MRRDock) - MRR from Stripe, RevenueCat, Paddle, Lemon Squeezy, Polar and Gumroad added up in the menu bar.
