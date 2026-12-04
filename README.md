@@ -276,6 +276,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 ### Screensavers and Wallpapers
 
 - [Clock.saver](https://github.com/soffes/Clock.saver) - Simple clock screensaver.
+- [Frostline](https://github.com/Yvsleyen00941/Frostline) - Snow that piles up on top of your windows, with a little red snowplow that comes by to clear it.
 - [Octosaver](https://github.com/DK1DA/Octosaver) - Screensaver showing GitHub Octocats.
 - [Wallpapers](https://github.com/orta/Wallpapers) - Mac app for downloading wallpapers.
 
