@@ -197,6 +197,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Featherbar](https://github.com/nim444/featherbar) - Featherweight menu bar system monitor showing CPU, RAM, power and temperature.
 - [FileZilla](https://filezilla-project.org/) - Cross-platform FTP and SFTP client written in C++ and wxWidgets.
 - [Fresher](https://github.com/AlexSergey/fresher) - Disk cleaner for developers that explains each category and its danger level before anything goes to the Trash.
+- [Glass](https://github.com/Ntarasiuk/glass) - Remote desktop for your Mac from any browser, including iPad and iPhone, with about 20 ms of delay.
 - [GrandPerspective](https://sourceforge.net/projects/grandperspectiv/) - Disk usage visualisation for macOS.
 - [IconCraft](https://github.com/gshipman223/IconCraft) - Give any Mac app a new name and icon in Finder, the Dock and Launchpad without modifying the app.
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - Prevents your Mac from going to sleep.
