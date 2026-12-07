@@ -272,6 +272,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Menew](https://github.com/Quost/menew) - Clipboard history, command palette, window layouts, screenshots, system monitor and meeting minutes in one menu bar app, with on-device AI.
 - [MRRDock](https://github.com/simonsruggi/MRRDock) - MRR from Stripe, RevenueCat, Paddle, Lemon Squeezy, Polar and Gumroad added up in the menu bar.
 - [Next Departures](https://github.com/stanczykwyatt/next-departures) - Live next departures for your bus and train stops in the menu bar.
+- [Plainsay](https://github.com/conrader/plainsay) - Native Swift/AppKit menu bar dictation app for Apple silicon Macs (macOS 14+) running WhisperKit or FluidAudio Parakeet locally, with optional Cloud mode.
 - [StockDock](https://github.com/simonsruggi/StockDock) - Stocks, ETFs, crypto and portfolio P&L in the menu bar, with real-time prices and alerts.
 
 ### Screensavers and Wallpapers
