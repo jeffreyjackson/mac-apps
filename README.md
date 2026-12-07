@@ -35,6 +35,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [AIQuotaBar](https://github.com/yagcioglutoprak/AIQuotaBar) - Live Claude, ChatGPT, Cursor and GitHub Copilot usage limits in the menu bar, with reset countdowns and alerts.
 - [Assistant](https://github.com/ciro-maciel/voice-assistant) - Voice assistant for Claude Code that listens, answers by voice and transcribes speech with a local Whisper model.
 - [Brow](https://github.com/efim0v/brow) - Shows Claude Code usage limits in the MacBook notch and runs parallel sessions in git worktrees.
+- [Knovum](https://github.com/madebyzan/knovum) - Local knowledge base where AI answers cite the page, paragraph, or timestamp they came from.
 - [Headroom](https://github.com/patwalls/headroom) - Claude Code usage meter showing session and weekly percentages in the menu bar. (archived)
 - [KyttoMCP](https://github.com/heyitsjakub/KyttoMCP) - Control panel for MCP servers across Claude Desktop, Claude Code, Cursor, VS Code and Codex.
 - [Lunavect](https://github.com/lovach/Lunavect) - Claude Code and Codex companion showing session status and usage limits with reset times.
