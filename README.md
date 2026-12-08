@@ -110,6 +110,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [SomaFM miniplayer](https://github.com/ealeksandrov/SomaFM-miniplayer) - Unofficial player for minimal background playback of SomaFM channels.
 - [Soundcleod](https://github.com/salomvary/soundcleod) - Standalone macOS browser for SoundCloud. (archived)
 - [Tonecap](https://github.com/stanczykwyatt/tonecap) - Design your keyboard's sound, synthesized with no recordings, and hear it as you type.
+- [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Offline virtual camera that replaces you with a 3D smoke cloud on Zoom, Teams, or Meet using hand gestures.
 - [VLC](https://github.com/videolan/vlc) - Cross-platform media player and streaming server written in C, C++ and Objective-C.
 
 ### Games
