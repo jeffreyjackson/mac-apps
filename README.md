@@ -259,7 +259,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Speech to Text](https://github.com/ciro-maciel/speech-to-text) - Press a shortcut, speak, and the text is pasted at the cursor, transcribed locally with whisper.cpp.
 - [StandLock](https://github.com/yagizdo/StandLock) - Stand-up break enforcer with a full-screen overlay and three discipline levels.
 - [Stash](https://github.com/ppearson/Stash) - Personal finance application for macOS.
-- [Stenografista](https://github.com/pantafive/stenografista) - Records calls and turns them into transcripts with speaker labels and summaries, using local models.
+- [Stenografista](https://github.com/pantafive/stenografista) - Records calls, then transcribes them, tells speakers apart and writes a summary, all on your Mac.
 - [Text to Speech](https://github.com/ciro-maciel/text-to-speech) - Reads selected text aloud with a local Piper voice or an online voice, in a small floating player.
 - [TimeScribe](https://github.com/WINBIGFOX/TimeScribe) - Offline working time tracker for macOS and Windows.
 - [TypeAloud](https://github.com/hellotaotao/typealoud) - Hold-to-talk dictation into any app, transcribed on-device with Qwen3-ASR, including mixed Chinese and English.
