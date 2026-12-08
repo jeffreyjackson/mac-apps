@@ -203,6 +203,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Glass](https://github.com/Ntarasiuk/glass) - Remote desktop for your Mac from any browser, including iPad and iPhone, with about 20 ms of delay.
 - [GrandPerspective](https://sourceforge.net/projects/grandperspectiv/) - Disk usage visualisation for macOS.
 - [IconCraft](https://github.com/gshipman223/IconCraft) - Give any Mac app a new name and icon in Finder, the Dock and Launchpad without modifying the app.
+- [Kage](https://gitlab.com/YKupriyanov/Kage) - Menu bar shield that blocks macOS telemetry, encrypts DNS, and freezes suspicious network processes.
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - Prevents your Mac from going to sleep.
 - [Kilobat CLI](https://github.com/seifip/kilobat-cli) - Network monitoring and diagnostics from the terminal, with a local MCP server.
 - [Lockpaw](https://github.com/sorkila/lockpaw) - Menu bar screen guard that locks and unlocks with a hotkey.
