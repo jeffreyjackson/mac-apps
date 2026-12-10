@@ -241,6 +241,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Frit](https://github.com/theluckystrike/frit) - Glaze recipe book for potters that reworks recipes when a material changes and tracks fired test tiles.
 - [Glim](https://github.com/glimapp/glim) - File viewer for Markdown, PDFs, images, JSON, CSV and source code, built with Rust.
 - [GraphSketcher](https://github.com/graphsketcher/GraphSketcher) - Graph drawing and data plotting app from the Omni Group.
+- [Hup](https://github.com/Yvsleyen00941/Hup) - Study buddy that climbs onto your browser when a feed like TikTok is in front, and closes the tab if you stay.
 - [Koru](https://github.com/koruworks/mono) - Local-first workspace for notes, documents and files with peer-to-peer sync, written in Rust.
 - [Ledge](https://github.com/egemertbalcik/Ledge) - Turns the MacBook notch into a status area for now playing, a timer, your next meeting, weather and notes.
 - [LibreOffice](https://github.com/LibreOffice/core) - Cross-platform office suite written in C++, Java and Python.
