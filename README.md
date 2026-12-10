@@ -210,6 +210,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Lockpaw](https://github.com/sorkila/lockpaw) - Menu bar screen guard that locks and unlocks with a hotkey.
 - [MacSweep](https://github.com/nihal4/macsweep) - Disk cleaner and app uninstaller that only deletes inside a fixed allowlist of cache folders.
 - [MenuMeters](https://github.com/yujitach/MenuMeters) - CPU, memory, disk and network monitors in the menu bar.
+- [Mirrorcord](https://github.com/az-13/mirrorcord) - Shows a USB-connected iPhone in a window and lets you control it from the Mac.
 - [Monolingual](https://github.com/IngmarStein/Monolingual) - Removes unneeded language localization files to free up disk space.
 - [Peel](https://github.com/TuguiDragos/Peel) - Uninstalls Mac apps along with every file they leave behind.
 - [PlugNPlayMac](https://github.com/Piero24/PlugNPlayMac) - Script that automates tasks when a device is connected to your Mac.
