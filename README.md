@@ -91,6 +91,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [CineNotch](https://github.com/NikOneZ1/cinenotch) - Docks Safari and Chrome Picture in Picture into the MacBook notch so the video isn't over your work.
 - [Clementine](https://github.com/clementine-player/Clementine) - Cross-platform music player and library organizer written in C++ and Qt.
 - [Comet Editor](https://github.com/boracomet/Comet-Editor) - Native SwiftUI toolkit for converting and editing images, video and PDFs.
+- [Fader](https://github.com/pantafive/fader) - Menu bar mixer that sets the volume and output device for each app separately.
 - [Floppeek](https://github.com/gfazioli/floppeek) - Quick Look previews and Finder thumbnails for Amiga disk images, IFF pictures and 8SVX sounds.
 - [Gifs](https://github.com/orta/gifs) - Mac app for finding GIFs. (archived)
 - [HandBrake](https://github.com/HandBrake/HandBrake) - Cross-platform video transcoder.
@@ -259,6 +260,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Speech to Text](https://github.com/ciro-maciel/speech-to-text) - Press a shortcut, speak, and the text is pasted at the cursor, transcribed locally with whisper.cpp.
 - [StandLock](https://github.com/yagizdo/StandLock) - Stand-up break enforcer with a full-screen overlay and three discipline levels.
 - [Stash](https://github.com/ppearson/Stash) - Personal finance application for macOS.
+- [Stenografista](https://github.com/pantafive/stenografista) - Records calls, then transcribes them, tells speakers apart and writes a summary, all on your Mac.
 - [Text to Speech](https://github.com/ciro-maciel/text-to-speech) - Reads selected text aloud with a local Piper voice or an online voice, in a small floating player.
 - [TimeScribe](https://github.com/WINBIGFOX/TimeScribe) - Offline working time tracker for macOS and Windows.
 - [TypeAloud](https://github.com/hellotaotao/typealoud) - Hold-to-talk dictation into any app, transcribed on-device with Qwen3-ASR, including mixed Chinese and English.
