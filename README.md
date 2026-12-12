@@ -111,6 +111,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Simple Comic](https://github.com/arauchfuss/Simple-Comic) - Comic viewer.
 - [SomaFM miniplayer](https://github.com/ealeksandrov/SomaFM-miniplayer) - Unofficial player for minimal background playback of SomaFM channels.
 - [Soundcleod](https://github.com/salomvary/soundcleod) - Standalone macOS browser for SoundCloud. (archived)
+- [Timbre](https://github.com/aonetimeusername/timbre) - Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers.
 - [Tonecap](https://github.com/stanczykwyatt/tonecap) - Design your keyboard's sound, synthesized with no recordings, and hear it as you type.
 - [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Offline virtual camera that replaces you with a 3D smoke cloud on Zoom, Teams, or Meet using hand gestures.
 - [VLC](https://github.com/videolan/vlc) - Cross-platform media player and streaming server written in C, C++ and Objective-C.
@@ -134,6 +135,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Show Desktop](https://github.com/stanczykwyatt/show-desktop) - Hide every window with one click or shortcut, then bring them all back where they were.
 - [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) - Adds a global delay to Command-Q to stop accidental app quits.
 - [Spectacle](https://github.com/eczarny/spectacle) - Organize your windows without using a mouse. (archived)
+- [Thrum](https://github.com/aonetimeusername/thrum) - Adds haptic feedback to the MacBook trackpad as you scroll, pinch and swipe.
 - [TripleClick](https://github.com/wilu222/tripleclick) - Turns a three-finger trackpad click into a middle click.
 - [Who Stole My Focus](https://github.com/stanczykwyatt/who-stole-my-focus) - Finds out which app keeps taking focus from your work, and when.
 - [Windows](https://github.com/ciro-maciel/windows) - Snaps windows to halves, full screen, center or custom sizes by shortcut or by dragging to a screen edge.
@@ -287,6 +289,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Clock.saver](https://github.com/soffes/Clock.saver) - Simple clock screensaver.
 - [Frostline](https://github.com/Yvsleyen00941/Frostline) - Snow that piles up on top of your windows, with a little red snowplow that comes by to clear it.
 - [Octosaver](https://github.com/DK1DA/Octosaver) - Screensaver showing GitHub Octocats.
+- [Velvane](https://github.com/aonetimeusername/velvane) - Live wallpaper for the Mac, with clocks, text and pictures you can place on the desktop.
 - [Wallpapers](https://github.com/orta/Wallpapers) - Mac app for downloading wallpapers.
 
 ## Apple Sample Projects
