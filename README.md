@@ -225,7 +225,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Swivel](https://github.com/jonathanlotan/Swivel) - Convert, resize, compress and OCR files from a radial wheel while dragging them, all offline.
 - [tag](https://github.com/jdberry/tag) - Command line tool to manipulate and query Finder tags on files.
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Stock ticker for macOS in the empty corner beside the Dock: one listing at a time, in its logo's colour.
-- [TidyByte](https://github.com/YORDINDIA/tidybyte) - Cleans junk, finds duplicates and uninstalls apps with leftovers, sending deletions to the Trash; includes a system monitor.
+- [TidyByte](https://github.com/YORDINDIA/tidybyte) - Cleans junk, finds duplicates, uninstalls apps with leftovers to the Trash; includes a system monitor.
 - [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Ejects your Time Machine disk after a backup and mounts it again when the next one is due.
 - [Tunnelblick](https://github.com/Tunnelblick/Tunnelblick) - Graphical user interface for OpenVPN.
 - [Unblock Eject](https://github.com/stanczykwyatt/unblock-eject) - Shows which apps are keeping a disk from ejecting, quits them and ejects.
