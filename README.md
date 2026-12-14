@@ -65,9 +65,11 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [CotEditor](https://github.com/coteditor/CotEditor) - Lightweight plain-text editor for macOS.
 - [FocusWriter](https://github.com/gottcode/focuswriter) - Cross-platform fullscreen word processor written in C++ and Qt.
 - [MacDown](https://github.com/MacDownApp/macdown) - Markdown editor.
+- [MacPad](https://github.com/nks-hub/nks-macpad) - Tabbed text editor with draft recovery.
 - [Markoff](https://github.com/kaishin/markoff) - Lightweight Markdown (CommonMark) previewer for macOS.
 - [Marp](https://github.com/yhatt/marp) - Markdown presentation writer built on Electron. (archived)
 - [nvALT](https://github.com/ttscoff/nv) - MultiMarkdown fork of Notational Velocity, a mouseless note-taking app.
+- [Textida](https://github.com/nks-hub/textida) - Text editor that opens files larger than RAM by reading them in pages.
 - [TextMate](https://github.com/textmate/textmate) - Graphical text editor for macOS.
 - [Visual Studio Code](https://github.com/Microsoft/vscode) - Cross-platform code editor built on Electron.
 - [VSCodium](https://github.com/VSCodium/vscodium) - Visual Studio Code without Microsoft branding, telemetry or licensing.
