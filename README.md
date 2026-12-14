@@ -41,6 +41,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Lunavect](https://github.com/lovach/Lunavect) - Claude Code and Codex companion showing session status and usage limits with reset times.
 - [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Private AI assistant that runs local models for chat, image generation and file search on your Mac.
 - [PromptBar](https://github.com/peterdsp/PromptBar) - Access multiple AI chats from the menu bar without opening a browser.
+- [Sena Prompt Pet](https://github.com/tomato-hug/sena-prompt-pet) - Press ⌥E to turn a rough draft into a structured prompt in place, with a desktop pet that plays piano as you type.
 - [Tintpad](https://github.com/sorkila/tintpad) - Hotkey launcher that opens a terminal at the right repo with a coding agent already running.
 
 ### Communication
