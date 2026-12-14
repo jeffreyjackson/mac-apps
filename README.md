@@ -53,6 +53,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Dejalu](https://github.com/dinhvh/dejalu) - Email client.
 - [fb-mac-messenger](https://github.com/rsms/fb-mac-messenger) - Mac wrapper for Facebook Messenger.
 - [Goofy](https://github.com/danielbuechele/goofy) - Facebook Messenger client for macOS.
+- [Hyperbox](https://github.com/daedlock/hyperbox) - Email and calendar client written in Rust with a Qt/QML interface.
 - [LimeChat](https://github.com/psychs/limechat) - IRC client for macOS.
 - [M](https://github.com/Mynigma/M) - Email client with device-to-device encryption for messages between M users.
 - [Spool](https://github.com/wes/spool) - Keyboard-driven IMAP email client written in Rust on gpui.
