@@ -80,6 +80,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 ### Web Browsers
 
 - [Brave Browser](https://github.com/brave/brave-browser) - Web browser built on Chromium with a focus on privacy.
+- [Cam](https://github.com/cam-browser/cam-browser) - Native Swift browser for macOS 26 with Liquid Glass windows and ad blocking.
 - [Firefox](https://github.com/mozilla-firefox/firefox) - Cross-platform web browser.
 - [Helium](https://github.com/JadenGeller/Helium) - Floating browser window that stays on top of other apps. (archived)
 - [Stedding](https://github.com/ysalitrynskyi/stedding-browser) - Arc-style Chromium browser with Spaces, pinned tabs and sidebar folders.
