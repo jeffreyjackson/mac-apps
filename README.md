@@ -58,6 +58,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Hyperbox](https://github.com/daedlock/hyperbox) - Email and calendar client written in Rust with a Qt/QML interface.
 - [LimeChat](https://github.com/psychs/limechat) - IRC client for macOS.
 - [M](https://github.com/Mynigma/M) - Email client with device-to-device encryption for messages between M users.
+- [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - Nextcloud Talk client for chat and calls, with accounts on several servers.
 - [Spool](https://github.com/wes/spool) - Keyboard-driven IMAP email client written in Rust on gpui.
 - [WhatsMac](https://github.com/stonesam92/ChitChat) - Native Mac app wrapper for WhatsApp Web.
 
@@ -255,6 +256,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [LibreOffice](https://github.com/LibreOffice/core) - Cross-platform office suite written in C++, Java and Python.
 - [Memo Export](https://github.com/stanczykwyatt/memo-export) - Exports your Voice Memos transcripts as Markdown with the audio, timestamped and Obsidian-friendly.
 - [neatly](https://github.com/alpozaydin/neatly) - AI file renamer that names downloads, screenshots and photos by their content, on-device.
+- [OwnNotes](https://github.com/nks-hub/ownnotes) - Nextcloud Notes client that keeps notes offline and syncs them as Markdown files.
 - [PDF Archiver](https://github.com/PDF-Archiver/PDF-Archiver) - Tag and archive PDF documents.
 - [Podcast Export](https://github.com/stanczykwyatt/podcast-export) - Exports your Apple Podcasts subscriptions as OPML and your listening history as notes and a spreadsheet.
 - [QGIS](https://github.com/qgis/QGIS) - Cross-platform geographic information system written in C++, Python and Qt.
