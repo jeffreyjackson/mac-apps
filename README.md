@@ -128,6 +128,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Screentendo](https://github.com/AaronRandall/Screentendo) - Turn your screen into a playable level of Mario.
 - [Snk](https://github.com/sfsam/Snk) - Snake with a twist, written in Swift.
 - [stockfish-mac](https://github.com/daylen/stockfish-mac) - Chess app for the Mac built on the Stockfish engine.
+- [SWizardNeo](https://github.com/SSStingg/SWizardNeo) - Open-source macOS app to transfer files and install games on a Nintendo Switch.
 
 ### Window Management and Input
 
