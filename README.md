@@ -262,6 +262,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Quickwords](https://github.com/quickwords/quickwords) - Text snippets that expand as you type and run tedious tasks.
 - [Reading List Export](https://github.com/stanczykwyatt/reading-list-export) - Exports your Safari Reading List as Markdown, a bookmarks file and an Instapaper-style CSV.
 - [Rem](https://github.com/kykim/rem) - Command-line tool to access the Reminders database.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Right Folder](https://github.com/stanczykwyatt/right-folder) - Shows open Finder folders, recent folders and favorites beside every Open and Save dialog.
 - [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free PDF reader that freezes everything outside the page into frosted ice.
 - [SelfControl](https://github.com/SelfControlApp/selfcontrol) - Blocks distracting websites for a set period of time.
