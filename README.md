@@ -215,6 +215,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - Prevents your Mac from going to sleep.
 - [Kilobat CLI](https://github.com/seifip/kilobat-cli) - Network monitoring and diagnostics from the terminal, with a local MCP server.
 - [Lockpaw](https://github.com/sorkila/lockpaw) - Menu bar screen guard that locks and unlocks with a hotkey.
+- [MacNotch](https://github.com/aashrithchittamuru/MacNotch) - Turns the MacBook notch into a Dynamic Island for music, timers, AirPods battery and live activities.
 - [MacSweep](https://github.com/nihal4/macsweep) - Disk cleaner and app uninstaller that only deletes inside a fixed allowlist of cache folders.
 - [MenuMeters](https://github.com/yujitach/MenuMeters) - CPU, memory, disk and network monitors in the menu bar.
 - [Mirrorcord](https://github.com/az-13/mirrorcord) - Shows a USB-connected iPhone in a window and lets you control it from the Mac.
