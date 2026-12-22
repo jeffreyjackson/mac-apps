@@ -259,6 +259,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [LibreOffice](https://github.com/LibreOffice/core) - Cross-platform office suite written in C++, Java and Python.
 - [Memo Export](https://github.com/stanczykwyatt/memo-export) - Exports your Voice Memos transcripts as Markdown with the audio, timestamped and Obsidian-friendly.
 - [neatly](https://github.com/alpozaydin/neatly) - AI file renamer that names downloads, screenshots and photos by their content, on-device.
+- [Oralo](https://github.com/CH563/oralo) - Teleprompter that follows your voice on-device and holds your place when you pause.
 - [OwnNotes](https://github.com/nks-hub/ownnotes) - Nextcloud Notes client that keeps notes offline and syncs them as Markdown files.
 - [PDF Archiver](https://github.com/PDF-Archiver/PDF-Archiver) - Tag and archive PDF documents.
 - [Podcast Export](https://github.com/stanczykwyatt/podcast-export) - Exports your Apple Podcasts subscriptions as OPML and your listening history as notes and a spreadsheet.
