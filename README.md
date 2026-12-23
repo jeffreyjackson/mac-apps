@@ -116,6 +116,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [ShotMap](https://github.com/ixiehao/ShotMap) - Video storyboard tool with smart frame selection, a manual timeline and PNG/JPG export.
 - [Shotnix](https://github.com/OMARVII/Shotnix) - Screenshots, screen recordings and a video editor with scrolling capture, annotation and text recognition.
 - [Simple Comic](https://github.com/arauchfuss/Simple-Comic) - Comic viewer.
+- [Snow Shot](https://github.com/mg-chao/snow-shot) - Screen capture and recording tool that lets you pin screenshots above other windows.
 - [SomaFM miniplayer](https://github.com/ealeksandrov/SomaFM-miniplayer) - Unofficial player for minimal background playback of SomaFM channels.
 - [Soundcleod](https://github.com/salomvary/soundcleod) - Standalone macOS browser for SoundCloud. (archived)
 - [Timbre](https://github.com/aonetimeusername/timbre) - Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers.
