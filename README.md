@@ -223,6 +223,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [MenuMeters](https://github.com/yujitach/MenuMeters) - CPU, memory, disk and network monitors in the menu bar.
 - [Mirrorcord](https://github.com/az-13/mirrorcord) - Shows a USB-connected iPhone in a window and lets you control it from the Mac.
 - [Monolingual](https://github.com/IngmarStein/Monolingual) - Removes unneeded language localization files to free up disk space.
+- [MyXterm](https://github.com/adramelech/MyXterm) - Cross-platform SSH, SFTP, RDP and VNC client with a session manager and serial support.
 - [Peel](https://github.com/TuguiDragos/Peel) - Uninstalls Mac apps along with every file they leave behind.
 - [PlugNPlayMac](https://github.com/Piero24/PlugNPlayMac) - Script that automates tasks when a device is connected to your Mac.
 - [Pulse](https://github.com/emgeorrk/pulse) - Menu bar system monitor with live CPU, memory, temperature, fan, network, disk, power and battery stats.
