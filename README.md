@@ -42,6 +42,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Private AI assistant that runs local models for chat, image generation and file search on your Mac.
 - [PromptBar](https://github.com/peterdsp/PromptBar) - Access multiple AI chats from the menu bar without opening a browser.
 - [Sena Prompt Pet](https://github.com/tomato-hug/sena-prompt-pet) - Press ⌥E to turn a rough draft into a structured prompt in place, with a desktop pet that plays piano as you type.
+- [sideby](https://github.com/Adonis0123/sideby) - Runs multiple Claude Code and Codex accounts side by side with a menu bar quota monitor.
 - [Tintpad](https://github.com/sorkila/tintpad) - Hotkey launcher that opens a terminal at the right repo with a coding agent already running.
 - [VoxtMini](https://github.com/hehehai/VoxtMini) - Native macOS voice dictation app that runs locally on Apple Silicon and adapts text to app context.
 
@@ -146,6 +147,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Spectacle](https://github.com/eczarny/spectacle) - Organize your windows without using a mouse. (archived)
 - [Thrum](https://github.com/aonetimeusername/thrum) - Adds haptic feedback to the MacBook trackpad as you scroll, pinch and swipe.
 - [TripleClick](https://github.com/wilu222/tripleclick) - Turns a three-finger trackpad click into a middle click.
+- [TypePilot](https://github.com/Adonis0123/typepilot) - Automatically switches macOS input sources per app and browser context.
 - [Who Stole My Focus](https://github.com/stanczykwyatt/who-stole-my-focus) - Finds out which app keeps taking focus from your work, and when.
 - [Windows](https://github.com/ciro-maciel/windows) - Snaps windows to halves, full screen, center or custom sizes by shortcut or by dragging to a screen edge.
 
