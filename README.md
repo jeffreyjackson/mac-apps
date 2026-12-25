@@ -240,6 +240,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Ejects your Time Machine disk after a backup and mounts it again when the next one is due.
 - [Tunnelblick](https://github.com/Tunnelblick/Tunnelblick) - Graphical user interface for OpenVPN.
 - [Unblock Eject](https://github.com/stanczykwyatt/unblock-eject) - Shows which apps are keeping a disk from ejecting, quits them and ejects.
+- [WiFi Lens](https://github.com/ShiinaLabs/wifi-lens) - Native macOS Wi-Fi analyzer for nearby networks, channels, and connection checks.
 
 ### Productivity
 - [Needle](https://github.com/Yvsleyen00941/Needle) - What's playing in the corner beside the Dock on macOS.
