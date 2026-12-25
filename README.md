@@ -105,6 +105,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [ImageAlpha](https://github.com/kornelski/ImageAlpha) - Mac GUI for pngquant, pngnq and posterizer. (archived)
 - [ItsPaint](https://github.com/joshlin2201/itspaint) - MS Paint for the Mac, written in Swift.
 - [Kap](https://github.com/wulkano/kap) - Screen recorder built with web technology.
+- [Kyuva](https://github.com/kiku-jw/kyuva) - Teleprompter that scrolls a script in a floating window near the camera.
 - [LocalSR](https://github.com/HerRei/local-upscale) - Upscales photos and videos and removes noise, blur and JPEG artifacts with on-device models, using the Neural Engine.
 - [LumaView](https://github.com/ixiehao/LumaView) - Folder-based image viewer with EXIF information and multipage PDF support.
 - [mac2imgur](https://github.com/mileswd/mac2imgur) - Upload screenshots and images to Imgur.
@@ -248,6 +249,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [BibDesk](https://sourceforge.net/projects/bibdesk/) - Bibliographic reference manager for macOS.
 - [Calibre](https://github.com/kovidgoyal/calibre) - Cross-platform e-book manager and converter written in Python and C++.
 - [Clippy](https://github.com/yarasaa/Clippy) - Card-based clipboard manager with content-aware previews, AI transformations and a screenshot editor.
+- [ClipStash Pro](https://github.com/kiku-jw/ClipStash) - Search local clipboard history and save selected excerpts as Markdown.
 - [CoinManager](https://github.com/D-32/CoinManager) - Coinbase client for macOS.
 - [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native macOS workspace dashboard and daily heads-up display with a 24h dial and triage signals.
 - [Copy 2FA](https://github.com/stanczykwyatt/copy-2fa) - Copies your newest 2FA code from Mail or Messages with one shortcut, plus a Touch ID authenticator.
