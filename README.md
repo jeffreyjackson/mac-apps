@@ -180,6 +180,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Unused](https://github.com/jeffhodnett/Unused) - Checks Xcode projects for unused resources.
 - [VisualJSON](https://github.com/youknowone/VisualJSON) - JSON pretty-viewer for macOS.
 - [vsux](https://github.com/shadowDragons/vsux) - Native macOS workspace with split terminals, files, Git, and Markdown preview.
+- [Whatis](https://github.com/Cole-Godfrey/whatis-mac) - Says what the value you select in any app means, like a Unix time, cron schedule or exit code.
 - [WWDC](https://github.com/insidegui/WWDC) - Unofficial WWDC app for macOS.
 
 ### Package Managers
