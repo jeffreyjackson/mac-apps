@@ -161,6 +161,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Color Picker Pro](https://github.com/oscardelben/Color-Picker-Pro) - Color detection tool for designers and developers.
 - [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Mirror, control and test Android emulators and phones, iOS simulators and iPhones side by side.
 - [Devtop](https://github.com/islandboymv/devtop) - Activity monitor for developers that shows which project, dev server or container is behind each port.
+- [Gitika](https://github.com/pantafive/gitika) - GitHub and GitLab notifications that still need you, in the menu bar, with wake-ups for Claude Code and Codex.
 - [GitUp](https://github.com/git-up/GitUp) - Simple but powerful Git client for macOS.
 - [Hex Fiend](https://github.com/HexFiend/HexFiend) - Fast hex editor for macOS.
 - [iro](https://github.com/ripeworks/iro) - Color picker menu bar app.
