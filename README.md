@@ -43,6 +43,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [PromptBar](https://github.com/peterdsp/PromptBar) - Access multiple AI chats from the menu bar without opening a browser.
 - [Sena Prompt Pet](https://github.com/tomato-hug/sena-prompt-pet) - Press ⌥E to turn a rough draft into a structured prompt in place, with a desktop pet that plays piano as you type.
 - [Tintpad](https://github.com/sorkila/tintpad) - Hotkey launcher that opens a terminal at the right repo with a coding agent already running.
+- [UsageBeacon](https://github.com/David-Cohen974/usage-beacon) - Tracks Claude, Codex, and Cursor usage budgets in the macOS menu bar.
 - [VoxtMini](https://github.com/hehehai/VoxtMini) - Native macOS voice dictation app that runs locally on Apple Silicon and adapts text to app context.
 
 ### Communication
