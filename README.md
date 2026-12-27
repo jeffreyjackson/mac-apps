@@ -149,6 +149,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [MacGesture](https://github.com/MacGesture/MacGesture) - Global mouse gestures for macOS.
 - [Plonk](https://github.com/ostapondo/Plonk) - Window manager with custom zones, workspaces, keep-awake, screenshots and agent control.
 - [Riffle](https://github.com/dorukyksl/riffle) - Window switcher that finds any window on any desktop, with live previews and typo-tolerant search.
+- [Selkie](https://github.com/Yvsleyen00941/Selkie) - Turns the edges of the trackpad into volume and brightness sliders while you hold a key.
 - [Show Desktop](https://github.com/stanczykwyatt/show-desktop) - Hide every window with one click or shortcut, then bring them all back where they were.
 - [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) - Adds a global delay to Command-Q to stop accidental app quits.
 - [Spectacle](https://github.com/eczarny/spectacle) - Organize your windows without using a mouse. (archived)
