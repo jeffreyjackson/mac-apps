@@ -41,6 +41,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Knovum](https://github.com/madebyzan/knovum) - Local knowledge base where AI answers cite the page, paragraph, or timestamp they came from.
 - [KyttoMCP](https://github.com/heyitsjakub/KyttoMCP) - Control panel for MCP servers across Claude Desktop, Claude Code, Cursor, VS Code and Codex.
 - [Lunavect](https://github.com/lovach/Lunavect) - Claude Code and Codex companion showing session status and usage limits with reset times.
+- [Notchi](https://github.com/cyrus-cai/notchi) - Local-first personal AI assistant in the Mac notch and menu bar, with chat, web search and connected apps. 
 - [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Private AI assistant that runs local models for chat, image generation and file search on your Mac.
 - [PromptBar](https://github.com/peterdsp/PromptBar) - Access multiple AI chats from the menu bar without opening a browser.
 - [Sena Prompt Pet](https://github.com/tomato-hug/sena-prompt-pet) - Press ⌥E to turn a rough draft into a structured prompt in place, with a desktop pet that plays piano as you type.
