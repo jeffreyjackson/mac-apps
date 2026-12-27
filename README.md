@@ -262,6 +262,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native macOS workspace dashboard and daily heads-up display with a 24h dial and triage signals.
 - [Copy 2FA](https://github.com/stanczykwyatt/copy-2fa) - Copies your newest 2FA code from Mail or Messages with one shortcut, plus a Touch ID authenticator.
 - [Cybokron Dock Groups](https://github.com/ercanatay/cybokron-dock-groups) - Groups apps and websites and opens, hides or closes a whole group from a popup over the Dock.
+- [EasySeal](https://github.com/youyinian288/EasySeal-ios-opensource) - Offline electronic seal designer, physical stamp cutout tool, and PDF stamper with cross-page seals.
 - [Frit](https://github.com/theluckystrike/frit) - Glaze recipe book for potters that reworks recipes when a material changes and tracks fired test tiles.
 - [Glim](https://github.com/glimapp/glim) - File viewer for Markdown, PDFs, images, JSON, CSV and source code, built with Rust.
 - [GraphSketcher](https://github.com/graphsketcher/GraphSketcher) - Graph drawing and data plotting app from the Omni Group.
