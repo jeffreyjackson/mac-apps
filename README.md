@@ -130,6 +130,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Tonecap](https://github.com/stanczykwyatt/tonecap) - Design your keyboard's sound, synthesized with no recordings, and hear it as you type.
 - [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Offline virtual camera that replaces you with a 3D smoke cloud on Zoom, Teams, or Meet using hand gestures.
 - [VLC](https://github.com/videolan/vlc) - Cross-platform media player and streaming server written in C, C++ and Objective-C.
+- [Volumist](https://github.com/jpdominguez/volumist) - Menu bar mixer that sets volume, output and EQ per app and lowers other apps during calls.
 
 ### Games
 
@@ -237,6 +238,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Monolingual](https://github.com/IngmarStein/Monolingual) - Removes unneeded language localization files to free up disk space.
 - [MyXterm](https://github.com/adramelech/MyXterm) - Cross-platform SSH, SFTP, RDP and VNC client with a session manager and serial support.
 - [Papack](https://github.com/SSStingg/Papack) - Moves Mac apps and their data to an external drive and cleans up junk and orphaned data.
+- [Papiro](https://github.com/jpdominguez/papiro) - Makes the screen look like paper with a tint, grayscale and grain, on a schedule.
 - [Peel](https://github.com/TuguiDragos/Peel) - Uninstalls Mac apps along with every file they leave behind.
 - [PlugNPlayMac](https://github.com/Piero24/PlugNPlayMac) - Script that automates tasks when a device is connected to your Mac.
 - [Pulse](https://github.com/emgeorrk/pulse) - Menu bar system monitor with live CPU, memory, temperature, fan, network, disk, power and battery stats.
