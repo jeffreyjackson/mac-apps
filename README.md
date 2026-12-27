@@ -92,6 +92,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 
 - [AMR](https://github.com/1orgar/amr) - Bit-perfect Apple Music server with auto DAC sample-rate sync, 64-bit DSP and remote control.
 - [Audacity](https://github.com/audacity/audacity) - Cross-platform multi-track audio editor and recorder.
+- [AudioSmith](https://github.com/hehehai/AudioSmith) - Turns text and books into speech with models that run locally on Apple silicon.
 - [Carol](https://github.com/AnaghSharma/Carol) - Minimal lyrics app that lives in the menu bar, built with SwiftUI.
 - [Castbar](https://github.com/itssarthak/castbar) - Control Chromecast, Google Home and Nest speakers from the menu bar.
 - [Catch](https://github.com/mipstian/catch) - Menu bar app that downloads torrents from RSS feeds (broadcatching).
