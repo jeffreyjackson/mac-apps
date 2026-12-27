@@ -42,7 +42,9 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Private AI assistant that runs local models for chat, image generation and file search on your Mac.
 - [PromptBar](https://github.com/peterdsp/PromptBar) - Access multiple AI chats from the menu bar without opening a browser.
 - [Sena Prompt Pet](https://github.com/tomato-hug/sena-prompt-pet) - Press ⌥E to turn a rough draft into a structured prompt in place, with a desktop pet that plays piano as you type.
+- [sideby](https://github.com/Adonis0123/sideby) - Runs multiple Claude Code and Codex accounts side by side with a menu bar quota monitor.
 - [Tintpad](https://github.com/sorkila/tintpad) - Hotkey launcher that opens a terminal at the right repo with a coding agent already running.
+- [UsageBeacon](https://github.com/David-Cohen974/usage-beacon) - Tracks Claude, Codex, and Cursor usage budgets in the macOS menu bar.
 - [VoxtMini](https://github.com/hehehai/VoxtMini) - Native macOS voice dictation app that runs locally on Apple Silicon and adapts text to app context.
 
 ### Communication
@@ -93,6 +95,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [AMR](https://github.com/1orgar/amr) - Bit-perfect Apple Music server with auto DAC sample-rate sync, 64-bit DSP and remote control.
 - [Audacity](https://github.com/audacity/audacity) - Cross-platform multi-track audio editor and recorder.
 - [Aureon](https://github.com/retrohog/Aureon) - Bit-perfect music player that shows the signal path from the file to your DAC.
+- [AudioSmith](https://github.com/hehehai/AudioSmith) - Turns text and books into speech with models that run locally on Apple silicon.
 - [Carol](https://github.com/AnaghSharma/Carol) - Minimal lyrics app that lives in the menu bar, built with SwiftUI.
 - [Castbar](https://github.com/itssarthak/castbar) - Control Chromecast, Google Home and Nest speakers from the menu bar.
 - [Catch](https://github.com/mipstian/catch) - Menu bar app that downloads torrents from RSS feeds (broadcatching).
@@ -106,6 +109,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [ImageAlpha](https://github.com/kornelski/ImageAlpha) - Mac GUI for pngquant, pngnq and posterizer. (archived)
 - [ItsPaint](https://github.com/joshlin2201/itspaint) - MS Paint for the Mac, written in Swift.
 - [Kap](https://github.com/wulkano/kap) - Screen recorder built with web technology.
+- [Kyuva](https://github.com/kiku-jw/kyuva) - Teleprompter that scrolls a script in a floating window near the camera.
 - [LocalSR](https://github.com/HerRei/local-upscale) - Upscales photos and videos and removes noise, blur and JPEG artifacts with on-device models, using the Neural Engine.
 - [LumaView](https://github.com/ixiehao/LumaView) - Folder-based image viewer with EXIF information and multipage PDF support.
 - [mac2imgur](https://github.com/mileswd/mac2imgur) - Upload screenshots and images to Imgur.
@@ -147,6 +151,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Spectacle](https://github.com/eczarny/spectacle) - Organize your windows without using a mouse. (archived)
 - [Thrum](https://github.com/aonetimeusername/thrum) - Adds haptic feedback to the MacBook trackpad as you scroll, pinch and swipe.
 - [TripleClick](https://github.com/wilu222/tripleclick) - Turns a three-finger trackpad click into a middle click.
+- [TypePilot](https://github.com/Adonis0123/typepilot) - Automatically switches macOS input sources per app and browser context.
 - [Who Stole My Focus](https://github.com/stanczykwyatt/who-stole-my-focus) - Finds out which app keeps taking focus from your work, and when.
 - [Windows](https://github.com/ciro-maciel/windows) - Snaps windows to halves, full screen, center or custom sizes by shortcut or by dragging to a screen edge.
 
@@ -162,6 +167,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Color Picker Pro](https://github.com/oscardelben/Color-Picker-Pro) - Color detection tool for designers and developers.
 - [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Mirror, control and test Android emulators and phones, iOS simulators and iPhones side by side.
 - [Devtop](https://github.com/islandboymv/devtop) - Activity monitor for developers that shows which project, dev server or container is behind each port.
+- [Gitika](https://github.com/pantafive/gitika) - GitHub and GitLab notifications that still need you, in the menu bar, with wake-ups for Claude Code and Codex.
 - [GitUp](https://github.com/git-up/GitUp) - Simple but powerful Git client for macOS.
 - [Hex Fiend](https://github.com/HexFiend/HexFiend) - Fast hex editor for macOS.
 - [iro](https://github.com/ripeworks/iro) - Color picker menu bar app.
@@ -181,6 +187,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Unused](https://github.com/jeffhodnett/Unused) - Checks Xcode projects for unused resources.
 - [VisualJSON](https://github.com/youknowone/VisualJSON) - JSON pretty-viewer for macOS.
 - [vsux](https://github.com/shadowDragons/vsux) - Native macOS workspace with split terminals, files, Git, and Markdown preview.
+- [Whatis](https://github.com/Cole-Godfrey/whatis-mac) - Says what the value you select in any app means, like a Unix time, cron schedule or exit code.
 - [WWDC](https://github.com/insidegui/WWDC) - Unofficial WWDC app for macOS.
 
 ### Package Managers
@@ -226,6 +233,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Mirrorcord](https://github.com/az-13/mirrorcord) - Shows a USB-connected iPhone in a window and lets you control it from the Mac.
 - [Monolingual](https://github.com/IngmarStein/Monolingual) - Removes unneeded language localization files to free up disk space.
 - [MyXterm](https://github.com/adramelech/MyXterm) - Cross-platform SSH, SFTP, RDP and VNC client with a session manager and serial support.
+- [Papack](https://github.com/SSStingg/Papack) - Moves Mac apps and their data to an external drive and cleans up junk and orphaned data.
 - [Peel](https://github.com/TuguiDragos/Peel) - Uninstalls Mac apps along with every file they leave behind.
 - [PlugNPlayMac](https://github.com/Piero24/PlugNPlayMac) - Script that automates tasks when a device is connected to your Mac.
 - [Pulse](https://github.com/emgeorrk/pulse) - Menu bar system monitor with live CPU, memory, temperature, fan, network, disk, power and battery stats.
@@ -241,6 +249,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Ejects your Time Machine disk after a backup and mounts it again when the next one is due.
 - [Tunnelblick](https://github.com/Tunnelblick/Tunnelblick) - Graphical user interface for OpenVPN.
 - [Unblock Eject](https://github.com/stanczykwyatt/unblock-eject) - Shows which apps are keeping a disk from ejecting, quits them and ejects.
+- [WiFi Lens](https://github.com/ShiinaLabs/wifi-lens) - Native macOS Wi-Fi analyzer for nearby networks, channels, and connection checks.
 
 ### Productivity
 - [Needle](https://github.com/Yvsleyen00941/Needle) - What's playing in the corner beside the Dock on macOS.
@@ -249,10 +258,12 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [BibDesk](https://sourceforge.net/projects/bibdesk/) - Bibliographic reference manager for macOS.
 - [Calibre](https://github.com/kovidgoyal/calibre) - Cross-platform e-book manager and converter written in Python and C++.
 - [Clippy](https://github.com/yarasaa/Clippy) - Card-based clipboard manager with content-aware previews, AI transformations and a screenshot editor.
+- [ClipStash Pro](https://github.com/kiku-jw/ClipStash) - Search local clipboard history and save selected excerpts as Markdown.
 - [CoinManager](https://github.com/D-32/CoinManager) - Coinbase client for macOS.
 - [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native macOS workspace dashboard and daily heads-up display with a 24h dial and triage signals.
 - [Copy 2FA](https://github.com/stanczykwyatt/copy-2fa) - Copies your newest 2FA code from Mail or Messages with one shortcut, plus a Touch ID authenticator.
 - [Cybokron Dock Groups](https://github.com/ercanatay/cybokron-dock-groups) - Groups apps and websites and opens, hides or closes a whole group from a popup over the Dock.
+- [EasySeal](https://github.com/youyinian288/EasySeal-ios-opensource) - Offline electronic seal designer, physical stamp cutout tool, and PDF stamper with cross-page seals.
 - [Frit](https://github.com/theluckystrike/frit) - Glaze recipe book for potters that reworks recipes when a material changes and tracks fired test tiles.
 - [Glim](https://github.com/glimapp/glim) - File viewer for Markdown, PDFs, images, JSON, CSV and source code, built with Rust.
 - [GraphSketcher](https://github.com/graphsketcher/GraphSketcher) - Graph drawing and data plotting app from the Omni Group.
