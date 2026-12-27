@@ -31,6 +31,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 
 ### AI and LLM
 
+- [Agentshade](https://github.com/CoachSteff/agentshade) - Idle screen that maps your running Claude Code, Codex and other AI agent sessions and shows what each is doing.
 - [AI Footprint](https://github.com/stanczykwyatt/ai-footprint) - Shows what AI coding tools leave on your Mac: disk usage, background processes, MCP servers and login items.
 - [AIQuotaBar](https://github.com/yagcioglutoprak/AIQuotaBar) - Live Claude, ChatGPT, Cursor and GitHub Copilot usage limits in the menu bar, with reset countdowns and alerts.
 - [Assistant](https://github.com/ciro-maciel/voice-assistant) - Voice assistant for Claude Code that listens, answers by voice and transcribes speech with a local Whisper model.
