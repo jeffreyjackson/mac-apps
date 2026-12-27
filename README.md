@@ -144,7 +144,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 
 - [Command Reopen](https://github.com/Feng6611/mac-command-reopen) - Restores an app's minimized or closed windows through the native Cmd+Tab switcher.
 - [DockFlow](https://github.com/minosssh1/DockFlow) - Minimizes and restores windows through Dock icon clicks.
-- - [Dockit](https://github.com/xicheng148/Dockit) - Dock any window to the edge of the screen.
+- [Dockit](https://github.com/xicheng148/Dockit) - Dock any window to the edge of the screen.
 - [Keyty](https://github.com/keytyapp/Keyty) - Shows your keyboard and mouse input as an on-screen overlay for demos and livestreams.
 - [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - Saves window layouts per external monitor and restores them when the monitor is plugged in again.
 - [MacGesture](https://github.com/MacGesture/MacGesture) - Global mouse gestures for macOS.
