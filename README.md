@@ -243,6 +243,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [RamDock](https://github.com/simonsruggi/RamDock) - RAM and CPU usage in the menu bar, with a process list for quitting or force quitting processes.
 - [Safelight](https://github.com/mopfaff/Safelight) - Schedules the color filter, brightness and Light/Dark appearance, fading the screen to red at night.
 - [Shady](https://github.com/mattgemmell/Shady) - Menu bar app to dim your Mac's screen.
+- [Shatl](https://github.com/mamontov-design/Shatl) - Native BitTorrent client for macOS built with SwiftUI.
 - [Shieldxy](https://github.com/RockxyApp/Shieldxy) - Auditable application firewall and connection monitor.
 - [SpaceMap](https://github.com/renkagod/spacemap) - Disk usage analyzer that draws your disk as a zoomable treemap while the scan runs.
 - [Swivel](https://github.com/jonathanlotan/Swivel) - Convert, resize, compress and OCR files from a radial wheel while dragging them, all offline.
