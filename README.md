@@ -167,6 +167,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 
 ### Developer Tools
 
+- [AkiTTY](https://github.com/defai-digital/akitty) - Mac terminal that lets you detach from running shells and reattach locally or over SSH to a Linux host.
 - [App Reviews](https://github.com/knutigro/AppReviews) - Keeps track of user reviews for your iPhone apps.
 - [Breaker](https://github.com/wata/Breaker) - Watches your launchd jobs, cron jobs, Folder Actions and SwiftBar plugins and notifies you when one breaks.
 - [Cactus](https://github.com/eudicots/Cactus) - Static site generator for designers in Python, with a lightweight GUI app for macOS.
