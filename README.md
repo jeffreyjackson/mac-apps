@@ -34,6 +34,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Agentshade](https://github.com/CoachSteff/agentshade) - Idle screen that maps your running Claude Code, Codex and other AI agent sessions and shows what each is doing.
 - [AI Footprint](https://github.com/stanczykwyatt/ai-footprint) - Shows what AI coding tools leave on your Mac: disk usage, background processes, MCP servers and login items.
 - [AIQuotaBar](https://github.com/yagcioglutoprak/AIQuotaBar) - Live Claude, ChatGPT, Cursor and GitHub Copilot usage limits in the menu bar, with reset countdowns and alerts.
+- [Alook](https://github.com/alookai/alook) - Shared desktop workspace where teammates collaborate in rooms with local Claude Code, Codex, and Cursor agents.
 - [Assistant](https://github.com/ciro-maciel/voice-assistant) - Voice assistant for Claude Code that listens, answers by voice and transcribes speech with a local Whisper model.
 - [Brow](https://github.com/efim0v/brow) - Shows Claude Code usage limits in the MacBook notch and runs parallel sessions in git worktrees.
 - [Headroom](https://github.com/patwalls/headroom) - Claude Code usage meter showing session and weekly percentages in the menu bar. (archived)
