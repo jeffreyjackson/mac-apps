@@ -31,6 +31,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 
 ### AI and LLM
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Desktop collaboration hub and local SQLite MCP server connecting AI coding agents across macOS sessions.
 - [Agentshade](https://github.com/CoachSteff/agentshade) - Idle screen that maps your running Claude Code, Codex and other AI agent sessions and shows what each is doing.
 - [AI Footprint](https://github.com/stanczykwyatt/ai-footprint) - Shows what AI coding tools leave on your Mac: disk usage, background processes, MCP servers and login items.
 - [AIQuotaBar](https://github.com/yagcioglutoprak/AIQuotaBar) - Live Claude, ChatGPT, Cursor and GitHub Copilot usage limits in the menu bar, with reset countdowns and alerts.
