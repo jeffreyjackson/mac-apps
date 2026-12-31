@@ -307,6 +307,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Stenografista](https://github.com/pantafive/stenografista) - Records calls, then transcribes them, tells speakers apart and writes a summary, all on your Mac.
 - [Text to Speech](https://github.com/ciro-maciel/text-to-speech) - Reads selected text aloud with a local Piper voice or an online voice, in a small floating player.
 - [TimeScribe](https://github.com/WINBIGFOX/TimeScribe) - Offline working time tracker for macOS and Windows.
+- [Torto](https://github.com/TortoTech/torto) - Ebook reader with a Focus Mode that brings one block at a time into view and dims surrounding text.
 - [TypeAloud](https://github.com/hellotaotao/typealoud) - Hold-to-talk dictation into any app, transcribed on-device with Qwen3-ASR, including mixed Chinese and English.
 - [Veil](https://github.com/Yvsleyen00941/Veil) - Focus app that freezes the whole screen over, except the one or two apps you're working in.
 - [Vienna](https://github.com/ViennaRSS/vienna-rss) - RSS and Atom feed reader.
