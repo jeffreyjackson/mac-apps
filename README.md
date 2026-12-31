@@ -80,6 +80,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Markoff](https://github.com/kaishin/markoff) - Lightweight Markdown (CommonMark) previewer for macOS.
 - [Marp](https://github.com/yhatt/marp) - Markdown presentation writer built on Electron. (archived)
 - [nvALT](https://github.com/ttscoff/nv) - MultiMarkdown fork of Notational Velocity, a mouseless note-taking app.
+- [SOCode](https://github.com/socodehq/socode) - Native IDE for working with coding agents such as Claude Code and Codex.
 - [Textida](https://github.com/nks-hub/textida) - Text editor that opens files larger than RAM by reading them in pages.
 - [TextMate](https://github.com/textmate/textmate) - Graphical text editor for macOS.
 - [Visual Studio Code](https://github.com/Microsoft/vscode) - Cross-platform code editor built on Electron.
