@@ -226,6 +226,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Cyberduck](https://github.com/iterate-ch/cyberduck) - Cross-platform browser for FTP, SFTP, WebDAV and cloud storage, written in Java and C#.
 - [dshb](https://github.com/beltex/dshb) - Terminal system monitor written in Swift.
 - [Dusty](https://github.com/yagcioglutoprak/dusty) - Menu bar disk cleaner with an allowlist-only deletion engine.
+- [Ember](https://github.com/Yvsleyen00941/Ember) - Shows which app is heating up your Mac or filling its memory with a brief glow on that app's window.
 - [Eul](https://github.com/gao-sun/eul) - System monitoring app for macOS.
 - [Fanny](https://github.com/DanielStormApps/Fanny) - Shows fan speeds and CPU and GPU temperatures in the menu bar and in widgets.
 - [Featherbar](https://github.com/nim444/featherbar) - Featherweight menu bar system monitor showing CPU, RAM, power and temperature.
