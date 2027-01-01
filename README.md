@@ -124,7 +124,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Radiola](https://github.com/SokoloffA/radiola) - Lightweight Internet radio player for macOS.
 - [Screenshots](https://github.com/ciro-maciel/screenshots) - Area, window and scrolling capture, text recognition, MP4 and GIF recording and annotation.
 - [Seashore](https://github.com/robaho/seashore) - Image editor based on parts of GIMP, built entirely in Cocoa.
-- [ShotMap](https://github.com/ixiehao/ShotMap) - Video storyboard tool with smart frame selection, a manual timeline and PNG/JPG export.
+- [ShotMap](https://github.com/ixiehao/ClipArray) - Video storyboard tool with smart frame selection, a manual timeline and PNG/JPG export.
 - [Shotnix](https://github.com/OMARVII/Shotnix) - Screenshots, screen recordings and a video editor with scrolling capture, annotation and text recognition.
 - [Simple Comic](https://github.com/arauchfuss/Simple-Comic) - Comic viewer.
 - [Snow Shot](https://github.com/mg-chao/snow-shot) - Screen capture and recording tool that lets you pin screenshots above other windows.
