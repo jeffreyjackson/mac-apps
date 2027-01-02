@@ -119,6 +119,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Kyuva](https://github.com/kiku-jw/kyuva) - Teleprompter that scrolls a script in a floating window near the camera.
 - [LocalSR](https://github.com/HerRei/local-upscale) - Upscales photos and videos and removes noise, blur and JPEG artifacts with on-device models, using the Neural Engine.
 - [LumaView](https://github.com/ixiehao/LumaView) - Folder-based image viewer with EXIF information and multipage PDF support.
+- [Lyrimuse](https://github.com/Yudaotor/lyrimuse) - Word-synced lyrics for Apple Music, Spotify and 28 more players, shown on the desktop or in the menu bar.
 - [mac2imgur](https://github.com/mileswd/mac2imgur) - Upload screenshots and images to Imgur.
 - [MP4Flow](https://github.com/ixiehao/MP4Flow) - FFmpeg front end for batch MP4 conversion, trimming, cropping, rotation and merging; needs FFmpeg installed.
 - [OhMyShot](https://github.com/MMFoundation/OhMyShot) - Menu bar screenshot and screen recording tool with annotation and on-device OCR.
