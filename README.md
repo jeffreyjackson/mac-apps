@@ -57,7 +57,6 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 
 - [Adium](https://github.com/adium/adium) - Instant messaging client.
 - [Bitpost](https://github.com/VoluntaryLabs/Bitpost) - Bitmessage client.
-- [CallReady](https://github.com/theluckystrike/barframe-apps/tree/main/apps/CallReady) - Shows your next calendar call, restores your preferred microphone and mutes it with one shortcut.
 - [Caprine](https://github.com/sindresorhus/caprine) - Facebook Messenger desktop app.
 - [Colloquy](https://github.com/colloquy/colloquy) - IRC client for macOS and iOS.
 - [Dejalu](https://github.com/dinhvh/dejalu) - Email client.
@@ -194,10 +193,8 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Realm Browser](https://github.com/realm/realm-browser-osx) - Open and modify Realm database files. (archived)
 - [Resign](https://github.com/LigeiaRowena/Resign) - Resign IPA files.
 - [rfig](https://github.com/tamia6/rfig) - Command completion menus and directory-scoped history suggestions for zsh, Bash and Fish.
-- [Rockxy](https://github.com/RockxyApp/Rockxy) - HTTP debugging proxy for intercepting HTTPS, inspecting APIs, mocking responses and debugging WebSocket traffic.
 - [SecretBar](https://github.com/secretbar/secretbar) - Keeps API keys in the Secure Enclave and injects them into commands behind Touch ID.
 - [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) - Use the Touch Bar on any Mac. (archived)
-- [Tracexy](https://github.com/RockxyApp/Tracexy) - Local-first network analysis of live traffic and PCAP captures as app-aware sessions.
 - [Unused](https://github.com/jeffhodnett/Unused) - Checks Xcode projects for unused resources.
 - [VisualJSON](https://github.com/youknowone/VisualJSON) - JSON pretty-viewer for macOS.
 - [vsux](https://github.com/shadowDragons/vsux) - Native macOS workspace with split terminals, files, Git, and Markdown preview.
@@ -257,7 +254,6 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Safelight](https://github.com/mopfaff/Safelight) - Schedules the color filter, brightness and Light/Dark appearance, fading the screen to red at night.
 - [Shady](https://github.com/mattgemmell/Shady) - Menu bar app to dim your Mac's screen.
 - [Shatl](https://github.com/mamontov-design/Shatl) - Native BitTorrent client for macOS built with SwiftUI.
-- [Shieldxy](https://github.com/RockxyApp/Shieldxy) - Auditable application firewall and connection monitor.
 - [SpaceMap](https://github.com/renkagod/spacemap) - Disk usage analyzer that draws your disk as a zoomable treemap while the scan runs.
 - [Swivel](https://github.com/jonathanlotan/Swivel) - Convert, resize, compress and OCR files from a radial wheel while dragging them, all offline.
 - [tag](https://github.com/jdberry/tag) - Command line tool to manipulate and query Finder tags on files.
@@ -281,7 +277,6 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Copy 2FA](https://github.com/stanczykwyatt/copy-2fa) - Copies your newest 2FA code from Mail or Messages with one shortcut, plus a Touch ID authenticator.
 - [Cybokron Dock Groups](https://github.com/ercanatay/cybokron-dock-groups) - Groups apps and websites and opens, hides or closes a whole group from a popup over the Dock.
 - [EasySeal](https://github.com/youyinian288/EasySeal-ios-opensource) - Offline electronic seal designer, physical stamp cutout tool, and PDF stamper with cross-page seals.
-- [Frit](https://github.com/theluckystrike/frit) - Glaze recipe book for potters that reworks recipes when a material changes and tracks fired test tiles.
 - [Glim](https://github.com/glimapp/glim) - File viewer for Markdown, PDFs, images, JSON, CSV and source code, built with Rust.
 - [GraphSketcher](https://github.com/graphsketcher/GraphSketcher) - Graph drawing and data plotting app from the Omni Group.
 - [Hup](https://github.com/Yvsleyen00941/Hup) - Study buddy that climbs onto your browser when a feed like TikTok is in front, and closes the tab if you stay.
