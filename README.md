@@ -52,6 +52,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Tintpad](https://github.com/sorkila/tintpad) - Hotkey launcher that opens a terminal at the right repo with a coding agent already running.
 - [UsageBeacon](https://github.com/David-Cohen974/usage-beacon) - Tracks Claude, Codex, and Cursor usage budgets in the macOS menu bar.
 - [VoxtMini](https://github.com/hehehai/VoxtMini) - Native macOS voice dictation app that runs locally on Apple Silicon and adapts text to app context.
+- [Xylem](https://github.com/t1nkl/xylem) - Native app that runs the Claude Code CLI in tabs and shows which session is working or waiting for you.
 
 ### Communication
 
