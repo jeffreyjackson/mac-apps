@@ -38,6 +38,7 @@ Entries marked `(archived)` are read-only upstream but still worth knowing about
 - [Alook](https://github.com/alookai/alook) - Shared desktop workspace where teammates collaborate in rooms with local Claude Code, Codex, and Cursor agents.
 - [Assistant](https://github.com/ciro-maciel/voice-assistant) - Voice assistant for Claude Code that listens, answers by voice and transcribes speech with a local Whisper model.
 - [Brow](https://github.com/efim0v/brow) - Shows Claude Code usage limits in the MacBook notch and runs parallel sessions in git worktrees.
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Native Rust workspace for OpenCode V2 with parallel Git worktrees, Missions, and HTTPS mobile remote access.
 - [Headroom](https://github.com/patwalls/headroom) - Claude Code usage meter showing session and weekly percentages in the menu bar. (archived)
 - [Jig Screen](https://github.com/HammaRidgeVentures/jig-ui-macos) - Idle screen that shows which Claude Code sessions are blocked on you, working or done.
 - [Knovum](https://github.com/madebyzan/knovum) - Local knowledge base where AI answers cite the page, paragraph, or timestamp they came from.
